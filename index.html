@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Y2K Zone - Minimalistic Neon Aesthetic</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <div class="logo">⚡ Y2K.ZONE</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Home Page -->
+    <div data-page="home" style="display: block;">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Welcome to Y2K Zone</h1>
+          <p>Step into the future of the past. Experience peak digital optimism with vibrant neons and bold aesthetics.</p>
+          <button class="cta-button" onclick="document.querySelector('a[href=\"#gallery\"]').click()">
+            Explore Gallery →
+          </button>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features">
+        <div class="container">
+          <h2>Why Y2K?</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <h3>✨ Neon Aesthetic</h3>
+              <p>Vibrant colors and glowing effects that capture the essence of Y2K design philosophy and digital culture.</p>
+            </div>
+            <div class="feature-card">
+              <h3>🎮 Retro Vibes</h3>
+              <p>Nostalgic elements inspired by early 2000s design trends, web culture, and digital optimism.</p>
+            </div>
+            <div class="feature-card">
+              <h3>⚡ Minimalistic</h3>
+              <p>Clean, focused design with bold accents. Less clutter, more impact. Pure HTML, CSS, and JavaScript.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Gallery Page -->
+    <div data-page="gallery" style="display: none;">
+      <!-- Gallery Header -->
+      <section style="padding: 3rem 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 255, 255, 0.05) 100%);">
+        <div class="container">
+          <h2>Design Gallery</h2>
+          <p>A collection of Y2K-inspired neon designs and aesthetic elements.</p>
+        </div>
+      </section>
+
+      <!-- Gallery Grid -->
+      <section class="gallery">
+        <div class="container">
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="images/gallery-1.jpg" alt="Neon Grid Design" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23000%22 width=%22300%22 height=%22300%22/%3E%3Cline x1=%220%22 y1=%220%22 x2=%22300%22 y2=%22300%22 stroke=%22%23FF1493%22 stroke-width=%222%22/%3E%3Cline x1=%22300%22 y1=%220%22 x2=%220%22 y2=%22300%22 stroke=%22%2300FFFF%22 stroke-width=%222%22/%3E%3C/svg%3E'">
+              <div class="gallery-overlay">
+                <h3>Neon Grid</h3>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="images/gallery-2.jpg" alt="Cyber Shapes" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23000%22 width=%22300%22 height=%22300%22/%3E%3Ccircle cx=%22150%22 cy=%22150%22 r=%2280%22 stroke=%22%2300FF00%22 stroke-width=%222%22 fill=%22none%22/%3E%3Crect x=%2270%22 y=%2270%22 width=%22160%22 height=%22160%22 stroke=%22%239D00FF%22 stroke-width=%222%22 fill=%22none%22/%3E%3C/svg%3E'">
+              <div class="gallery-overlay">
+                <h3>Cyber Shapes</h3>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="images/gallery-3.jpg" alt="Neon Pattern" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23000%22 width=%22300%22 height=%22300%22/%3E%3Cpath d=%22M0,150 Q75,75 150,150 T300,150%22 stroke=%22%23FF1493%22 stroke-width=%222%22 fill=%22none%22/%3E%3Cpath d=%22M0,100 Q75,25 150,100 T300,100%22 stroke=%22%2300FFFF%22 stroke-width=%222%22 fill=%22none%22/%3E%3Cpath d=%22M0,200 Q75,125 150,200 T300,200%22 stroke=%22%2300FF00%22 stroke-width=%222%22 fill=%22none%22/%3E%3C/svg%3E'">
+              <div class="gallery-overlay">
+                <h3>Neon Pattern</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Design Reference Section -->
+      <section style="padding: 5rem 0; border-bottom: 1px solid rgba(255, 20, 147, 0.05);">
+        <div class="container">
+          <h2>Design System</h2>
+          <div class="features-grid" style="margin-top: 3rem;">
+            <div class="feature-card">
+              <h3>Color Palette</h3>
+              <p><strong>Neon Pink:</strong> #FF1493</p>
+              <p><strong>Electric Cyan:</strong> #00FFFF</p>
+              <p><strong>Lime Green:</strong> #00FF00</p>
+              <p><strong>Purple:</strong> #9D00FF</p>
+            </div>
+            <div class="feature-card">
+              <h3>Typography</h3>
+              <p><strong>Headings:</strong> Space Mono (Bold)</p>
+              <p><strong>Body:</strong> Poppins (Regular)</p>
+              <p><strong>Sizes:</strong> 3.5rem - 1rem</p>
+            </div>
+            <div class="feature-card">
+              <h3>Effects</h3>
+              <p><strong>Glow:</strong> Neon text-shadow</p>
+              <p><strong>Animations:</strong> Smooth transitions</p>
+              <p><strong>Hover:</strong> Scale & color shift</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Y2K Zone. Minimalistic neon aesthetic. Pure HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
